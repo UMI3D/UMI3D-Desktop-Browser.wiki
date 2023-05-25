@@ -6,7 +6,7 @@ Last updated: 24/05/2023
 
  
 
-Thank you for using our open-source web browser ("Browser"). We are committed to protecting your privacy and ensuring the confidentiality of your information. This Privacy and Confidentiality Policy explains how we collect, use, disclose, and safeguard your personal information when you use the Browser.
+Thank you for using our open-source UMI3D browser ("Browser"). We are committed to protecting your privacy and ensuring the confidentiality of your information. This Privacy and Confidentiality Policy explains how we collect, use, disclose, and safeguard your personal information when you use the Browser.
 
  
 
