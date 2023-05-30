@@ -2,7 +2,7 @@ Privacy and Confidentiality Policy
 
  
 
-Last updated: 24/05/2023
+Last updated: 30/05/2023
 
  
 
