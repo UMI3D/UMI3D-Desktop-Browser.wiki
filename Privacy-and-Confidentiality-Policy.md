@@ -44,7 +44,7 @@ Thank you for using our open-source UMI3D browser ("Browser"). We are committed 
  
 
 7. Contact Us
-7.1. If you have any questions or concerns about this Privacy and Confidentiality Policy or our practices regarding your information, please contact us at [email address].
+7.1. If you have any questions or concerns about this Privacy and Confidentiality Policy or our practices regarding your information, please contact us at julien.casarin@inetum.com.
 
  
 
