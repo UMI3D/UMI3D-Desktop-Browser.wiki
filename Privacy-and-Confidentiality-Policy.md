@@ -23,8 +23,8 @@ Thank you for using our open-source UMI3D browser ("Browser"). We are committed 
  
 
 3. Cookies and Similar Technologies
-3.1. Cookies: The Browser may use cookies and similar technologies to enhance your browsing experience. Cookies are small text files that are stored on your device when you visit websites. They help us recognize your preferences and provide customized content and features. You have the option to disable cookies in your browser settings, although this may impact certain features of the Browser.
-3.2. Third-Party Services: The Browser may include third-party services or links to third-party websites that have their own privacy policies. We are not responsible for the practices or policies of these third parties. We encourage you to review their privacy policies before providing any information or using their services.
+3.1. Cookies: The Browser may use cookies and similar technologies to enhance your browsing experience. Cookies are data files that are stored on your device when you visit environment. They help us recognize your preferences and provide customized content and features. You have the option to decline cookies when joining an environment, although this may impact certain features of the environment.
+3.2. Third-Party Services: The Browser may include third-party services or links to third-party websites or environment that have their own privacy policies. We are not responsible for the practices or policies of these third parties. We encourage you to review their privacy policies before providing any information or using their services.
 
  
 
