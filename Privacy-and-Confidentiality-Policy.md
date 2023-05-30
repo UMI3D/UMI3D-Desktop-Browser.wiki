@@ -12,13 +12,13 @@ Thank you for using our open-source UMI3D browser ("Browser"). We are committed 
 
 1. Information We Collect
 1.1. Personal Information: We do not collect any personally identifiable information ("Personal Information") when you use the Browser. Personal Information refers to data that can be used to identify or contact you, such as your name, email address, or phone number.
-1.2. Non-Personal Information: We may collect non-personal information about your usage of the Browser, such as your IP address, device information, browser type, and usage statistics. This information is collected in an anonymized and aggregated form and is used for analytical purposes to improve the Browser's performance and user experience.
+1.2. Non-Personal Information: We do not collect any non personally identifiable information ("Non-Personal Information") when you use the Browser, such as your IP address, device information, browser type, and usage statistics.
 
  
 
 2. Use of Information
 2.1. Personal Information: Since we do not collect any Personal Information, we do not use or disclose such information.
-2.2. Non-Personal Information: The non-personal information we collect may be used to analyze trends, monitor the Browser's performance, identify technical issues, and improve the features and functionality of the Browser. This information may also be used for statistical or research purposes, but it will always be anonymized and aggregated to ensure your privacy.
+2.2. Non-Personal Information: Since we do not collect any Non-Personal Information, we do not use or disclose such information.
 
  
 
